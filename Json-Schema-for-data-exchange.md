@@ -1,19 +1,20 @@
 # Json schema for data exchange
 Here is json schema for the data exchange from host app to the ReportBuilder component.
 
-Incoming data can have multiple datasets. It is an array of datasets. An incoming dataset can include following properties:
-id
-name
-chartType
-layout
-data
+Incoming data can have multiple datasets. It is an array of datasets. A single dataset can include following properties:
+* id
+* name
+* chartType
+* layout
+* data
 
-chartType can be "line", "bar", "pie", "scatter", "table"
+_chartType_ can be "line", "bar", "pie", "scatter", "table"
 
-layout defines the attributes of the view
+_layout_ defines the attributes of the view
 
-data contains the actual raw values
+_data_ contains the actual raw values
 
+```
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "http://videostation.us/reportbuilder/report-input.json",
@@ -178,9 +179,11 @@ data contains the actual raw values
     }
   }
 }
+```
 
 # Sample dataset
 This sample includes data for one line chart, one pie chart, and one table.
+```
 {
     "data": [
       {
@@ -489,3 +492,4 @@ This sample includes data for one line chart, one pie chart, and one table.
       }
     ]
   }
+```
